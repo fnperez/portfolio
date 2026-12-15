@@ -35,14 +35,23 @@ import LogoSentryLight from "@/public/images/logos/icon-sentry-light.svg";
 import LogoJest from "@/public/images/logos/icon-jest.svg";
 import LogoClaude from "@/public/images/logos/icon-claude.svg";
 
-import LogoKuen from "@/public/images/logos/logo-kuenapp.svg";
+import LogoFever from "@/public/images/logos/logo-fever.svg";
+import LogoFeverLight from "@/public/images/logos/logo-fever-light.svg";
+import LogoAmalgama from "@/public/images/logos/logo-amalgama.svg";
+import LogoAmalgamaLight from "@/public/images/logos/logo-amalgama-light.svg";
+import LogoMahisoft from "@/public/images/logos/logo-mahisoft.svg";
+import LogoMahisoftLight from "@/public/images/logos/logo-mahisoft-light.svg";
+import LogoLightit from "@/public/images/logos/logo-lightit.svg";
+import LogoLightitLight from "@/public/images/logos/logo-lightit-light.svg";
+import LogoDigbang from "@/public/images/logos/logo-digbang.png";
+import LogoDigbangLight from "@/public/images/logos/logo-digbang-light.png";
 import LogoClubnito from "@/public/images/logo-clubnito.png";
 
 import ProjectFever from "@/public/images/project-fever.png";
 import ProjectWorkoutAnytime from "@/public/images/project-workoutanytime.png";
 import ProjectVeryBusy from "@/public/images/project-verybusy.png";
 import ProjectMorpheus from "@/public/images/project-morpheus.png";
-import ProjectKuen from "@/public/images/project-kuen.png";
+import ProjectKuen from "@/public/images/project-kuen.jpg";
 import ProjectBSG from "@/public/images/project-bsg.png";
 import ProjectSoCity from "@/public/images/project-socity.png";
 import ProjectIlantHealth from "@/public/images/project-ilanthealth.png";
@@ -251,6 +260,8 @@ export const TECHNOLOGIES: TechDetails[] = [
 export const EXPERIENCES: ExperienceDetails[] = [
   {
     company: "Fever",
+    logo: LogoFever,
+    darkModeLogo: LogoFeverLight,
     position: "Senior Full Stack Engineer",
     currentlyWorkHere: true,
     startDate: new Date(2025, 0),
@@ -264,6 +275,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
   },
   {
     company: "Amalgama",
+    logo: LogoAmalgama,
+    darkModeLogo: LogoAmalgamaLight,
     position: "Senior Full Stack Developer",
     currentlyWorkHere: true,
     startDate: new Date(2025, 0),
@@ -277,8 +290,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
   },
   {
     company: "Mahisoft Inc",
-    logo: LogoKuen,
-    logoAlt: "Kuen logo",
+    logo: LogoMahisoft,
+    darkModeLogo: LogoMahisoftLight,
     position: "Tech Lead & Mobile Developer",
     startDate: new Date(2024, 0),
     endDate: new Date(2025, 0),
@@ -307,6 +320,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
   },
   {
     company: "Light-It",
+    logo: LogoLightit,
+    darkModeLogo: LogoLightitLight,
     position: "Senior Full Stack Developer",
     startDate: new Date(2022, 0),
     endDate: new Date(2023, 0),
@@ -319,6 +334,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
   },
   {
     company: "Amalgama",
+    logo: LogoAmalgama,
+    darkModeLogo: LogoAmalgamaLight,
     position: "Full Stack Developer",
     startDate: new Date(2019, 0),
     endDate: new Date(2022, 0),
@@ -341,6 +358,8 @@ export const EXPERIENCES: ExperienceDetails[] = [
   },
   {
     company: "DigBang",
+    logo: LogoDigbang,
+    darkModeLogo: LogoDigbangLight,
     position: "Full Stack Developer",
     startDate: new Date(2013, 0),
     endDate: new Date(2019, 0),

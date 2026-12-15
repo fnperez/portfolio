@@ -28,7 +28,7 @@ const ExperienceDetails = ({
             src={logo}
             srcForDarkMode={darkModeLogo}
             alt={logoAlt ?? `${company} logo`}
-            className="max-w-[120px]"
+            className="h-auto max-h-16 w-auto max-w-[120px]"
           />
         ) : (
           <Typography variant="subtitle" className="font-semibold text-gray-900">
