@@ -23,11 +23,10 @@ const Logo = () => (
   <span
     className={mergeClasses(
       logoFont.className,
-      "flex flex-col text-[26px] leading-[0.95] tracking-tight text-gray-900"
+      "text-[28px] leading-none tracking-tight text-gray-900"
     )}
   >
-    <span>facundo</span>
-    <span>perez</span>
+    fnperez
   </span>
 );
 
