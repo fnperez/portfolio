@@ -43,6 +43,7 @@ import LogoMahisoft from "@/public/images/logos/logo-mahisoft.svg";
 import LogoMahisoftLight from "@/public/images/logos/logo-mahisoft-light.svg";
 import LogoLightit from "@/public/images/logos/logo-lightit.svg";
 import LogoLightitLight from "@/public/images/logos/logo-lightit-light.svg";
+import LogoRobinTests from "@/public/images/logos/logo-robintests.png";
 import LogoDigbang from "@/public/images/logos/logo-digbang.png";
 import LogoDigbangLight from "@/public/images/logos/logo-digbang-light.png";
 import LogoClubnito from "@/public/images/logo-clubnito.png";
@@ -347,6 +348,7 @@ export const EXPERIENCES: ExperienceDetails[] = [
   },
   {
     company: "RobinTests",
+    logo: LogoRobinTests,
     position: "Full Stack Developer",
     startDate: new Date(2019, 0),
     endDate: new Date(2019, 0),
