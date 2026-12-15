@@ -8,9 +8,10 @@ export type TechDetails = {
 };
 
 export type ExperienceDetails = {
-  logo: string | StaticImageData;
+  company: string;
+  logo?: string | StaticImageData;
   darkModeLogo?: string | StaticImageData;
-  logoAlt: string;
+  logoAlt?: string;
   position: string;
   currentlyWorkHere?: boolean;
   startDate: Date;
@@ -26,9 +27,3 @@ export type ProjectDetails = {
   technologies: string[];
 };
 
-export type TestimonialDetails = {
-  personName: string;
-  personAvatar?: string | StaticImageData;
-  testimonial: string;
-  title: string;
-};

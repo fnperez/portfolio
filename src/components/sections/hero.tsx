@@ -31,11 +31,11 @@ const HeroSection = () => {
               <span className="inline-block animate-waving-hand">👋</span>
             </Typography>
             <Typography>
-              I&apos;m a senior mobile developer specializing in React Native
-              and full stack development. I focus on building scalable mobile
-              applications that support millions of users, with expertise in
-              team leadership, A/B testing, and UX optimization. I deliver
-              high-quality apps that make a real impact.
+              I&apos;m a product-focused Full Stack &amp; Mobile Developer with
+              13+ years of experience building scalable web and mobile
+              applications, with deep expertise in taking products from zero
+              to one. Today I build the tools Fever&apos;s partners use to run
+              their white-label ticketing sites.
             </Typography>
           </div>
           <div className="flex flex-col gap-2">

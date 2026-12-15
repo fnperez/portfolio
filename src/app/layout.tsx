@@ -12,7 +12,7 @@ const inter = Inter({ subsets: ["latin"] });
 const title = "Facundo Perez | Senior Developer";
 const description =
   "Senior Developer specializing in full stack development with expertise in modern web technologies and cloud solutions.";
-const url = "https://portfolio.devmates.io";
+const url = "https://portfolio.fnperez.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: title,
     images: [
       {
-        url: "/images/open-graph-sagar.png",
+        url: "/images/facundo-headshot.jpg",
       },
     ],
   },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     title,
     description,
     creator: "@fnperez",
-    images: "/images/open-graph-sagar.png",
+    images: "/images/facundo-headshot.jpg",
   },
   icons: {
     icon: "/images/favicon.ico",

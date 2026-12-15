@@ -8,10 +8,11 @@ import IconButton from '@/components/general/icon-button';
 
 const ThemeSwitcher = () => {
   const [mounted, setMounted] = useState(false);
-  const { theme, setTheme } = useTheme();
+  // resolvedTheme turns "system" into the actual light/dark value
+  const { resolvedTheme, setTheme } = useTheme();
 
   const toggleTheme = () => {
-    setTheme(theme === 'dark' ? 'light' : 'dark');
+    setTheme(resolvedTheme === 'dark' ? 'light' : 'dark');
   };
 
   useEffect(() => {
@@ -29,7 +30,7 @@ const ThemeSwitcher = () => {
 
   return (
     <IconButton onClick={toggleTheme}>
-      {theme === 'dark' ? <Sun /> : <MoonStar />}
+      {resolvedTheme === 'dark' ? <Sun /> : <MoonStar />}
     </IconButton>
   );
 };

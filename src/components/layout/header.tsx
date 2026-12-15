@@ -18,16 +18,18 @@ import ThemeSwitcher from "@/components/general/theme-switcher";
 import IconButton from "@/components/general/icon-button";
 import DownloadCV from "@/components/general/download-cv";
 import Typography from "@/components/general/typography";
-import ImageWrapper from "../data-display/image-wrapper";
+import { logoFont } from "@/lib/fonts";
 
 const Logo = () => (
-  <ImageWrapper
-    src="/images/logo-light.png"
-    srcForDarkMode="/images/logo.png"
-    alt="Logo"
-    width={128}
-    height={128}
-  />
+  <span
+    className={mergeClasses(
+      logoFont.className,
+      "flex flex-col text-[26px] leading-[0.95] tracking-tight text-gray-900"
+    )}
+  >
+    <span>facundo</span>
+    <span>perez</span>
+  </span>
 );
 
 const Header = () => {

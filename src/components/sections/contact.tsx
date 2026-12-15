@@ -1,21 +1,22 @@
 "use client";
 
 import { useState } from "react";
-import { Copy, Mail, Phone } from "lucide-react";
+import { Copy, Mail } from "lucide-react";
 // import Link from 'next/link';
 
 import SocialIcons from "@/components/data-display/social-icons";
 import Tag from "@/components/data-display/tag";
 import IconButton from "@/components/general/icon-button";
 import Typography from "@/components/general/typography";
+import WhatsAppIcon from "@/components/icons/whatsapp";
 import Container from "@/components/layout/container";
 import useWindowSize from "@/hooks/use-window-size";
 import { copyTextToClipboard } from "@/lib/utils";
 
-let email = "facundo@devmates.io";
-let phone = "+54 1130726484";
+let email = "facundo@fnperez.com";
+let whatsapp = "fnperez";
 
-type CopyValue = "email" | "phone";
+type CopyValue = "email" | "whatsapp";
 
 const ContactSection = () => {
   const { width } = useWindowSize();
@@ -70,14 +71,12 @@ const ContactSection = () => {
             </IconButton>
           </div>
           <div className="flex items-center gap-4 md:gap-5">
-            <Phone className="h-6 w-6 md:h-8 md:w-8" />
-            {/* <Link href={`tel:${phone.replace(' ', '')}`}> */}
-            <Typography variant="h2">{phone}</Typography>
-            {/* </Link> */}
+            <WhatsAppIcon className="h-6 w-6 md:h-8 md:w-8" />
+            <Typography variant="h2">{whatsapp}</Typography>
             <IconButton
               size={width && width < 768 ? "md" : "lg"}
-              onClick={() => handleCopyClick(phone.replace(" ", ""), "phone")}
-              showTooltip={isCopied && copiedValueType === "phone"}
+              onClick={() => handleCopyClick(whatsapp, "whatsapp")}
+              showTooltip={isCopied && copiedValueType === "whatsapp"}
               tooltipText="Copied!"
             >
               <Copy />

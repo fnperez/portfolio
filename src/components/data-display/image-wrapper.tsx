@@ -16,7 +16,8 @@ const ImageWrapper = ({
 }: ImageWrapperProps) => {
   // Ref :: https://github.com/pacocoursey/next-themes#avoid-hydration-mismatch
   const [mounted, setMounted] = useState(false);
-  const { theme } = useTheme();
+  // resolvedTheme turns "system" into the actual light/dark value
+  const { resolvedTheme } = useTheme();
 
   useEffect(() => {
     setMounted(true);
@@ -26,7 +27,7 @@ const ImageWrapper = ({
     return null;
   }
 
-  const finalSrc = theme === 'dark' ? srcForDarkMode || src : src;
+  const finalSrc = resolvedTheme === 'dark' ? srcForDarkMode || src : src;
 
   return <Image src={finalSrc!} alt={alt} {...props} />;
 };

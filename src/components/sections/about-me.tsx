@@ -34,19 +34,19 @@ const AboutMeSection = () => {
             Curious about me? Here you have it:
           </Typography>
           <Typography>
-            I&apos;m a passionate senior mobile developer who specializes in
-            React Native and full stack development. I am enthusiastic about
-            building scalable, high-performance mobile applications that support
-            millions of users. Team leadership, UX optimization, and creating
-            exceptional user experiences are what drive me every day.
+            I&apos;m a product-focused Full Stack &amp; Mobile Developer with
+            13+ years of experience building scalable applications, with deep
+            expertise in products zero-to-one. I&apos;m a startup lover, with
+            the soft skills to handle pressure, volatility and high-paced
+            environments.
           </Typography>
           <Typography>
             I began my journey as a mobile developer, and since then, I&apos;ve
             continued to grow and evolve as a developer, taking on new
             challenges and learning the latest technologies along the way. Now,
-            as a senior developer, I&apos;m leading teams and architecting
-            mobile applications using modern technologies such as React Native,
-            TypeScript, Node.js, AWS, and much more.
+            as a senior developer, I&apos;ve led teams and architected web,
+            mobile and backend systems with technologies such as React Native,
+            Next.js, Angular, Node.js, Python, Kafka, Kubernetes and AWS.
           </Typography>
           <Typography>
             I am very much a progressive thinker and enjoy working on products
@@ -69,7 +69,7 @@ const AboutMeSection = () => {
           <Typography>Finally, some quick bits about me.</Typography>
           <div className="flex flex-col gap-2 md:flex-row md:gap-6">
             <ul className="flex list-inside list-disc flex-col gap-2">
-              <Typography component="li">System Engineering Degree</Typography>
+              <Typography component="li">Software Engineering (UTN)</Typography>
               <Typography component="li">Senior Developer</Typography>
             </ul>
             <ul className="flex list-inside list-disc flex-col gap-2">
