@@ -1,6 +1,7 @@
 import Script from "next/script";
 import { Inter } from "next/font/google";
 import { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 
 import "./globals.css";
 import Header from "@/components/layout/header";
@@ -91,6 +92,7 @@ export default function RootLayout({
           <main className="flex min-h-screen w-full flex-col">{children}</main>
           <Footer />
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
