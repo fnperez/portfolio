@@ -11,7 +11,6 @@ import {
 } from "@/components/navigation/drawer";
 import { NAV_LINKS } from "@/lib/data";
 import { mergeClasses } from "@/lib/utils";
-import useWindowSize from "@/hooks/use-window-size";
 import useScroll from "@/hooks/use-scroll";
 import Link from "@/components/navigation/link";
 import ThemeSwitcher from "@/components/general/theme-switcher";
@@ -35,14 +34,16 @@ const Logo = () => (
 const Header = () => {
   const scrolled = useScroll(40);
   const [isOpen, setIsOpen] = useState(false);
-  const size = useWindowSize();
 
-  // close sidebar if open in screen size < 768px
+  // close the mobile drawer once the viewport grows to the desktop layout (md, 768px)
   useEffect(() => {
-    if (size?.width && size?.width > 767 && isOpen) {
-      setIsOpen(false);
-    }
-  }, [size, isOpen]);
+    const desktop = window.matchMedia("(min-width: 768px)");
+    const closeOnDesktop = (event: MediaQueryListEvent) => {
+      if (event.matches) setIsOpen(false);
+    };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
 
   return (
     <header

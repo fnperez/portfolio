@@ -1,5 +1,4 @@
 import * as React from "react";
-import NextLink, { LinkProps as NextLinkProps } from "next/link";
 
 import { mergeClasses } from "@/lib/utils";
 

@@ -1,6 +1,6 @@
 import Script from "next/script";
 import { Inter } from "next/font/google";
-import { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 
 import "./globals.css";
 import Header from "@/components/layout/header";
@@ -12,7 +12,7 @@ const inter = Inter({ subsets: ["latin"] });
 const title = "Facundo Perez | Senior Developer";
 const description =
   "Senior Developer specializing in full stack development with expertise in modern web technologies and cloud solutions.";
-const url = "https://portfolio.fnperez.com";
+const url = "https://fnperez.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(url),
@@ -29,10 +29,6 @@ export const metadata: Metadata = {
     "TypeScript Developer",
   ],
   creator: "Facundo Perez",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "white" },
-    { media: "(prefers-color-scheme: dark)", color: "black" },
-  ],
   openGraph: {
     type: "website",
     url,
@@ -59,6 +55,13 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "white" },
+    { media: "(prefers-color-scheme: dark)", color: "black" },
+  ],
+};
+
 const googleAnalyticsId = process.env.GOOGLE_ANALYTICS_ID;
 
 export default function RootLayout({
@@ -67,7 +70,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="!scroll-smooth" suppressHydrationWarning>
+    <html lang="en" className="scroll-smooth!" suppressHydrationWarning>
       {googleAnalyticsId ? (
         <head>
           <Script

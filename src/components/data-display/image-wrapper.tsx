@@ -1,8 +1,9 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 import Image, { ImageProps, StaticImageData } from 'next/image';
 import { useTheme } from 'next-themes';
+
+import useMounted from '@/hooks/use-mounted';
 
 type ImageWrapperProps = ImageProps & {
   srcForDarkMode?: string | StaticImageData;
@@ -15,13 +16,9 @@ const ImageWrapper = ({
   ...props
 }: ImageWrapperProps) => {
   // Ref :: https://github.com/pacocoursey/next-themes#avoid-hydration-mismatch
-  const [mounted, setMounted] = useState(false);
+  const mounted = useMounted();
   // resolvedTheme turns "system" into the actual light/dark value
   const { resolvedTheme } = useTheme();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   if (!mounted) {
     return null;

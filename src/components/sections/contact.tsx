@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { Copy, Mail } from "lucide-react";
-// import Link from 'next/link';
 
 import SocialIcons from "@/components/data-display/social-icons";
 import Tag from "@/components/data-display/tag";
@@ -13,8 +12,8 @@ import Container from "@/components/layout/container";
 import useWindowSize from "@/hooks/use-window-size";
 import { copyTextToClipboard } from "@/lib/utils";
 
-let email = "facundo@fnperez.com";
-let whatsapp = "fnperez";
+const email = "facundo@fnperez.com";
+const whatsapp = "fnperez";
 
 type CopyValue = "email" | "whatsapp";
 
@@ -30,12 +29,11 @@ const ContactSection = () => {
       await copyTextToClipboard(text);
       setIsCopied(true);
       setCopiedValueType(type);
-      let timoutId: any = setTimeout(() => {
+      setTimeout(() => {
         setIsCopied(false);
         setCopiedValueType(null);
-        clearTimeout(timoutId);
       }, 1500);
-    } catch (error) {
+    } catch {
       setIsCopied(false);
       setCopiedValueType(null);
       alert("Unable to copy!");

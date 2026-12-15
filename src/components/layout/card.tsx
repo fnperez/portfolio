@@ -1,6 +1,6 @@
 import { mergeClasses } from '@/lib/utils';
 
-interface CardProps extends React.HTMLAttributes<HTMLDivElement> {}
+type CardProps = React.HTMLAttributes<HTMLDivElement>;
 
 const Card = ({ className, children, ...props }: CardProps) => {
   return (

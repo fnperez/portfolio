@@ -15,6 +15,7 @@ const Tag = React.forwardRef<HTMLDivElement, TagProps>(
           'flex items-center justify-center rounded-xl bg-gray-200 px-5 py-1',
           className
         )}
+        ref={ref}
         {...props}
       >
         <Typography variant="body3" className="font-medium">

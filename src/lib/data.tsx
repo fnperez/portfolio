@@ -1,4 +1,4 @@
-import { Github, Linkedin, Figma } from "lucide-react";
+import { Github, Linkedin, Figma } from "@/components/icons/brand-icons";
 
 import LogoJavascript from "@/public/images/logos/icon-javascript.svg";
 import LogoTypescript from "@/public/images/logos/icon-typescript.svg";
